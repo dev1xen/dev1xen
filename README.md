@@ -1,3 +1,21 @@
+<a href="https://persona-portfolio-rosy.vercel.app" target="_blank">
+  <img src="./preview.jpg" width="100%" alt="Persona Portfolio" />
+</a>
+
+<br />
+
+<p align="left">
+  <a href="https://persona-portfolio-rosy.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Website-001845?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  </a>
+  <a href="mailto:mishviraj2411@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/dev1xen" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
 <div align="left">
 
 # Viraj
