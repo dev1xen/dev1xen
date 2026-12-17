@@ -1,5 +1,5 @@
 <a href="https://persona-portfolio-rosy.vercel.app" target="_blank">
-  <img src="./preview.ppg" width="100%" alt="Persona Portfolio" />
+  <img src="./preview.png" width="100%" alt="Persona Portfolio" />
 </a>
 
 <br />
