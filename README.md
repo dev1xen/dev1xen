@@ -45,9 +45,11 @@ I'm a Computer Engineering student based in Mumbai, India. Alongside academics, 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev1xen&layout=compact&theme=transparent&hide_border=true" height="155" alt="Top Languages" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dev1xen&theme=minimal&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev1xen/dev1xen/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev1xen/dev1xen/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dev1xen/dev1xen/output/github-snake.svg" />
+</picture>
 
 ---
 
