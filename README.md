@@ -33,9 +33,22 @@
 <img src="https://img.shields.io/badge/Mumbai-India-0A66C2?style=flat&logo=googlemaps&logoColor=white" alt="Location" />
 <img src="https://img.shields.io/badge/Open%20to-Freelance-22c55e?style=flat" alt="Open to freelance" />
 
+<br /><br />
+
+<a href="#about">About</a> ·
+<a href="#services">Services</a> ·
+<a href="#work">Work</a> ·
+<a href="#build">How I Build</a> ·
+<a href="#stack">Stack</a> ·
+<a href="#roadmap">Roadmap</a> ·
+<a href="#stats">Stats</a> ·
+<a href="#contact">Contact</a>
+
 </div>
 
 ---
+
+<a id="about"></a>
 
 ### 👋 About
 
@@ -52,6 +65,9 @@ ask_me_about: [Next.js, React, Supabase, Python, API design]
 open_to: [Freelance, Collaborations, Interesting AI builds]
 ```
 
+> [!NOTE]
+> I'm a student and a founder at the same time, so I care about shipping real products for real businesses, not just tutorials.
+
 ---
 
 ### ⚡ Right Now
@@ -62,6 +78,8 @@ open_to: [Freelance, Collaborations, Interesting AI builds]
 
 ---
 
+<a id="services"></a>
+
 ### 💼 What I Do at DuoDomain
 
 | Service | What you get |
@@ -71,7 +89,12 @@ open_to: [Freelance, Collaborations, Interesting AI builds]
 | 🤖 **AI Integration** | LLM-powered chatbots, RAG pipelines and automation for real businesses |
 | 🛒 **E-commerce** | Storefronts with smooth UX, quick checkout and optimized media |
 
+> [!TIP]
+> Need a website, an API or an AI feature for your business? Email me with a short brief and I'll reply with a plan and timeline.
+
 ---
+
+<a id="work"></a>
 
 ### 🚀 Selected Engineering Work
 
@@ -93,6 +116,8 @@ Pinned repo cards (optional): uncomment and replace REPO_NAME with your real rep
 
 ---
 
+<a id="build"></a>
+
 ### 🧭 How I Build
 
 ```mermaid
@@ -106,7 +131,19 @@ flowchart LR
     F --> G
 ```
 
+### ⏱️ Where My Time Goes
+
+```mermaid
+pie showData title Focus split
+    "Frontend (Next.js, React)" : 35
+    "Backend and APIs" : 30
+    "AI and RAG" : 25
+    "Cloud and DevOps" : 10
+```
+
 ---
+
+<a id="stack"></a>
 
 ### 🛠️ Technical Stack
 
@@ -130,6 +167,28 @@ flowchart LR
 
 ---
 
+<a id="roadmap"></a>
+
+### 🗺️ 2027 Roadmap
+
+```mermaid
+gantt
+    title What I'm working towards
+    dateFormat YYYY-MM-DD
+    axisFormat %b
+    section Learning
+    FastAPI and Python backends :a1, 2027-01-01, 60d
+    LLM agents and RAG          :a2, after a1, 75d
+    System design               :a3, 2027-01-01, 150d
+    section Building
+    Grow DuoDomain              :b1, 2027-01-01, 180d
+    Ship a production AI product :b2, 2027-03-15, 90d
+```
+
+---
+
+<a id="stats"></a>
+
 ### 📊 GitHub Analytics
 
 <p align="center">
@@ -144,8 +203,6 @@ flowchart LR
 <p align="center">
   <img src="https://ghchart.rshah.org/3B82F6/dev1xen" width="100%" alt="Contribution chart" />
 </p>
-
----
 
 ### 🐍 Contribution Snake
 
@@ -182,12 +239,51 @@ flowchart LR
 
 </details>
 
+<details>
+<summary><b>🔒 How I Approach Security</b></summary>
+
+<br />
+
+- Row Level Security on every Supabase table that holds user data
+- Hardened HTTP security headers on production deployments
+- Environment variables for all secrets, never committed to the repo
+- Input validation on both the client and the API layer
+
+</details>
+
 ---
 
+<a id="contact"></a>
+
+### 📬 Let's Work Together
+
+```bash
+$ whoami
+viraj
+
+$ cat contact.txt
+email   : mishviraj2411@gmail.com
+website : persona-portfolio-rosy.vercel.app
+status  : open to freelance, API engineering and AI builds
+
+$ ./start-project.sh
+> Got an idea? Let's build it.
+```
+
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
-  <br /><br />
-  <sub>Open to freelance collaborations, API engineering & interesting AI builds.</sub>
-  <br /><br />
-  <sub>⭐ If you like what you see, drop a star on my repos.</sub>
+
+<a href="mailto:mishviraj2411@gmail.com?subject=Project%20Inquiry%20via%20GitHub">
+  <img src="https://img.shields.io/badge/Start%20a%20Project-Email%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Start a project" />
+</a>
+
+<br /><br />
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
+
+<br /><br />
+
+<sub>Open to freelance collaborations, API engineering & interesting AI builds.</sub>
+<br />
+<sub>⭐ If you like what you see, drop a star on my repos.</sub>
+
 </div>
