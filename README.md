@@ -1,39 +1,39 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001845,100:0A66C2&height=200&section=header&text=Viraj&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%26%20AI%20Engineer&descAlignY=55&descSize=18" width="100%" alt="Header" />
-
-<div align="center">
-  <a href="https://github.com/dev1xen">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Building+scalable+web+applications;Shipping+custom+APIs+for+real+businesses;Engineering+production-ready+AI+systems;Co-founder+%40+DuoDomain" alt="Typing animation" />
-  </a>
-</div>
-
-<br />
-
 <a href="https://persona-portfolio-rosy.vercel.app" target="_blank">
   <img src="./preview.png" width="100%" alt="Persona Portfolio" />
 </a>
 
 <br />
 
-<p align="center">
-  <a href="https://persona-portfolio-rosy.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Website-001845?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
-  </a>
-  <a href="mailto:mishviraj2411@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/dev1xen" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dev1xen&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/dev1xen?style=flat&logo=github&label=Followers&color=181717" alt="Followers" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=flat" alt="Open to work" />
-</p>
+# Viraj
+**Full-Stack Developer & AI Engineer · Co-founder @ DuoDomain**
+
+*Building scalable web applications, custom APIs, and production-ready AI systems for real-world businesses.*
+
+<br />
+
+<a href="https://persona-portfolio-rosy.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Website-001845?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+</a>
+<a href="mailto:mishviraj2411@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/dev1xen" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="#" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=dev1xen&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/dev1xen?style=flat&logo=github&label=Followers&color=181717" alt="Followers" />
+<img src="https://img.shields.io/badge/Mumbai-India-0A66C2?style=flat&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Open%20to-Freelance-22c55e?style=flat" alt="Open to freelance" />
+
+</div>
 
 ---
 
@@ -54,6 +54,25 @@ open_to: [Freelance, Collaborations, Interesting AI builds]
 
 ---
 
+### ⚡ Right Now
+
+| 🔨 Building | 📚 Learning | 🎯 Next Goal |
+| :--- | :--- | :--- |
+| Full-stack AI apps with RAG pipelines | FastAPI, LLM agents, system design | Ship a production-grade AI product |
+
+---
+
+### 💼 What I Do at DuoDomain
+
+| Service | What you get |
+| :--- | :--- |
+| 🌐 **Web Engineering** | Fast, secure, conversion-focused websites built with Next.js and React |
+| 🔌 **Custom APIs** | Clean REST backends in Node.js and Python, ready for production |
+| 🤖 **AI Integration** | LLM-powered chatbots, RAG pipelines and automation for real businesses |
+| 🛒 **E-commerce** | Storefronts with smooth UX, quick checkout and optimized media |
+
+---
+
 ### 🚀 Selected Engineering Work
 
 | Project | Description | Stack |
@@ -62,6 +81,30 @@ open_to: [Freelance, Collaborations, Interesting AI builds]
 | **[DuoDomain Agency Platform](#)** | Agency storefront with tiered service architecture, custom lead-capture chatbot, hardened security headers, and Row Level Security inquiry tracking. | `Next.js` `Supabase` `Vercel` |
 | **[DualFrame Studio](#)** | High-performance media portfolio engineered with dynamic photo/video toggling, categorized asset galleries, and optimized Cloudinary video delivery. | `React` `Cloudinary` `CSS` |
 | **[RSW Nutrition](#)** | Custom e-commerce storefront featuring interactive motion sequences, optimized mobile UX, and streamlined quick-checkout flows. | `JavaScript` `HTML/CSS` `UPI Flow` |
+
+<!--
+Pinned repo cards (optional): uncomment and replace REPO_NAME with your real repo names.
+
+<p align="center">
+  <a href="https://github.com/dev1xen/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev1xen&repo=REPO_NAME_1&theme=transparent&hide_border=true" /></a>
+  <a href="https://github.com/dev1xen/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev1xen&repo=REPO_NAME_2&theme=transparent&hide_border=true" /></a>
+</p>
+-->
+
+---
+
+### 🧭 How I Build
+
+```mermaid
+flowchart LR
+    A[Idea] --> B[Design]
+    B --> C[Next.js Frontend]
+    C --> D[API Layer]
+    D --> E[(Supabase)]
+    D --> F[AI and RAG]
+    E --> G[Deploy on Vercel]
+    F --> G
+```
 
 ---
 
@@ -99,15 +142,7 @@ open_to: [Freelance, Collaborations, Interesting AI builds]
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dev1xen&theme=react-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff" width="100%" alt="Contribution activity graph" />
-</p>
-
----
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dev1xen&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
+  <img src="https://ghchart.rshah.org/3B82F6/dev1xen" width="100%" alt="Contribution chart" />
 </p>
 
 ---
@@ -122,10 +157,37 @@ open_to: [Freelance, Collaborations, Interesting AI builds]
 
 ---
 
+<details>
+<summary><b>🎯 My Engineering Principles</b></summary>
+
+<br />
+
+- **Ship fast, then refine.** A working product beats a perfect plan.
+- **Security by default.** Hardened headers, Row Level Security and validated inputs from day one.
+- **Performance is a feature.** Optimized media, lean bundles and mobile-first UX.
+- **Build for the business.** Every feature should help the client convert, retain or save time.
+
+</details>
+
+<details>
+<summary><b>⚡ Quick Facts</b></summary>
+
+<br />
+
+- 🎓 Computer Engineering student in Mumbai
+- 🤝 Co-founder of DuoDomain
+- 🧠 Exploring RAG pipelines and LLM agents
+- 🌱 Learning FastAPI and system design
+- 📫 Best way to reach me: **mishviraj2411@gmail.com**
+
+</details>
+
+---
+
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
   <br /><br />
   <sub>Open to freelance collaborations, API engineering & interesting AI builds.</sub>
+  <br /><br />
+  <sub>⭐ If you like what you see, drop a star on my repos.</sub>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001845,100:0A66C2&height=100&section=footer" width="100%" alt="Footer" />
